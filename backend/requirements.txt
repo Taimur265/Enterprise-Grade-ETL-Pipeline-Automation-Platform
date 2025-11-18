@@ -1,0 +1,106 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.23
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+alembic==1.13.0
+redis==5.0.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+openpyxl==3.1.2
+xlrd==2.0.1
+python-docx==1.1.0
+
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+pytesseract==0.3.10
+pdf2image==1.16.3
+pikepdf==8.10.1
+
+# API Integration
+httpx==0.25.2
+aiohttp==3.9.1
+requests==2.31.0
+oauthlib==3.2.2
+requests-oauthlib==1.3.1
+gql==3.5.0
+zeep==4.2.1
+
+# Database Connectors
+pymongo==4.6.1
+cassandra-driver==3.29.0
+elasticsearch==8.11.1
+snowflake-connector-python==3.6.0
+google-cloud-bigquery==3.14.1
+boto3==1.34.7
+
+# Message Queues
+kafka-python==2.0.2
+pika==1.3.2
+celery==5.3.6
+
+# Data Quality & Validation
+great-expectations==0.18.8
+cerberus==1.3.5
+jsonschema==4.20.0
+
+# NLP & ML
+spacy==3.7.2
+scikit-learn==1.3.2
+transformers==4.36.2
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==41.0.7
+
+# Monitoring & Logging
+prometheus-client==0.19.0
+structlog==23.2.0
+python-json-logger==2.0.7
+
+# Cloud Storage
+boto3==1.34.7
+azure-storage-blob==12.19.0
+google-cloud-storage==2.14.0
+
+# Utilities
+python-dotenv==1.0.0
+tenacity==8.2.3
+schedule==1.2.1
+croniter==2.0.1
+pytz==2023.3.post1
+python-dateutil==2.8.2
+jinja2==3.1.2
+pyyaml==6.0.1
+toml==0.10.2
+
+# File Formats
+pyarrow==14.0.2
+fastavro==1.9.3
+xmltodict==0.13.0
+orjson==3.9.10
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.23.2
+pytest-cov==4.1.0
+httpx==0.25.2
+factory-boy==3.3.0
+faker==21.0.0
+
+# Development
+black==23.12.1
+isort==5.13.2
+flake8==6.1.0
+mypy==1.7.1
+pre-commit==3.6.0
